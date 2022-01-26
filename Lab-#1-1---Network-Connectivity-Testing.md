@@ -46,7 +46,26 @@
       - There is 1 IP address that is listed as being assigned to www.champlain.edu
   - Take a screenshot of the cmd window and paste it below.
     - ![](https://i.imgur.com/ew9GTrY.png)
-
+# Tech Journal Questions for Lab
+Record the following for the ipconfig, ping, tracert, and nslookup commands:
+What information does each command provide?
+- ipconfig
+  - This command displays all of the current IP addresses assigned to a machine, as well as DNS settings.
+- ping
+  - This command tests whether or not a host can be connected to by your system.
+- tracert
+  - This command determines the route to a specific web address and displays to you how it got there.
+- nslookup
+  - This command is mainly used to determine the IP address of a specific host, or the domain name of an IP address.
+How do you use each one?
+- ping/tracert
+  - Type the respective command into the command prompt, followed by a space and the name of the desired host/website.
+- ipconfig
+  - Simply run ipconfig, or ipconfig /all
+- nslookup
+  - Run the nslookup command, and in the field with the ">" type the desired host/website.
+Document how you open a command prompt on Windows.
+- The command prompt can be opened on windows by pressing the Windows key, typing "cmd" and pressing enter.
 
 
 
