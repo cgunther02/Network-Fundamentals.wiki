@@ -34,13 +34,17 @@
     - ![](https://i.imgur.com/7GucMru.png)
 
 - Answer the following: (1 point) Add screen capture
-  - Type bing.com
-    - How many IP addresses are assigned to bing.com?
-      - There are 3 IP addresses that are listed as being assigned to bing.com
+  - Type www.youtube.com
+    - What is the actual name of www.youtube.com?  How many IP addresses are assigned to www.youtube.com?
+      - The actual name of www.youtube.com is "youtube-ui.l.google.com
+      - There are 20 IP addresses assigned to the website.
+    - Take a screenshot of the cmd window and paste it below.
+      - ![](https://i.imgur.com/Xo9QxCG.png)
   - Type www.champlain.edu. 
-    - How many IP addresses are assigned to champlain.edu?
-      - There is 1 IP address that is listed as being assigned to champlain.edu
-  - Take a screenshot of the cmd window and paste below (both entries are in below screenshot).
+    - What is the actual name for www.champlain.edu? How many IP addresses are assigned to champlain.edu?
+      - It appears that the actual name for www.champlain.edu is in fact just www.champlain.edu.
+      - There is 1 IP address that is listed as being assigned to www.champlain.edu
+  - Take a screenshot of the cmd window and paste it below.
     - ![](https://i.imgur.com/ew9GTrY.png)
 
 
