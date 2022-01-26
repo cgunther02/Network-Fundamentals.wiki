@@ -64,8 +64,8 @@ How do you use each one?
   - Simply run ipconfig, or ipconfig /all
 - nslookup
   - Run the nslookup command, and in the field with the ">" type the desired host/website.
-Document how you open a command prompt on Windows.
-- The command prompt can be opened on windows by pressing the Windows key, typing "cmd" and pressing enter.
+- Document how you open a command prompt on Windows.
+  - The command prompt can be opened on windows by pressing the Windows key, typing "cmd" and pressing enter.
 
 
 
