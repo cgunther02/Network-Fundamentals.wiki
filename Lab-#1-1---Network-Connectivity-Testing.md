@@ -1,3 +1,5 @@
+# Lab Summary
+Using the Windows Command Prompt, different commands were run to find out specific information relating to my computer's networking information, along with networking information for certain websites.
 # Network Discovery Lab Part 1
 - Fill in the following information for your Ethernet Adapter:
   - IPv4 Address:
