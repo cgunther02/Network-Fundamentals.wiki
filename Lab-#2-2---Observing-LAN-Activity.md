@@ -1,3 +1,5 @@
+# Lab Summary
+Using a Xubuntu virtual machine, Wireshark along with the ping command was used to determine the MAC addresses of specific systems.
 # I. Observe a simple capture - Ping the Default Gateway
 - Record: Include the default gateway IP in your submission
   - 10.0.17.2
