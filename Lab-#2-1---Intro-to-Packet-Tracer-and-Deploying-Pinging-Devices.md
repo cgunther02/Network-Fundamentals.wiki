@@ -1,3 +1,5 @@
+# Lab Summary
+Using the Packet Tracer application, a small network of 6 PCs was set up and connected to 2 different switches. One of the PCs connected to the first switch was then used to ping a PC connected to the other switch to test a successfully connected network.
 # SUBMIT: Screenshot of the completed lab in Packet Tracer with your name visible on Workspace:
 ![](https://i.imgur.com/TN9CL39.png)
 # SUBMIT: A screenshot of the PC0 terminal window showing a successful ping of PC1:
