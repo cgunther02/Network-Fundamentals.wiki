@@ -1,3 +1,5 @@
+# Lab Summary
+A small LAN was created in Packet Tracer, and using the switches CLI, a MAC address table was created.
 # Q1: SUBMIT the answers to the following questions
 What is the MAC address of PC0?
 - 0005.5E23.412C
