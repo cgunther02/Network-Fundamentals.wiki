@@ -12,6 +12,7 @@ What is the Source and Destination MAC address on the workstation receiving the 
   - b4:fb:e4:1e:6c:97
 - Destination
   - b0:6e:bf:2a:45:02
+
 Why are they different?
 - They are different because each port on a switch has its own MAC address. Because both workstations are connected to different ports, they will have different source/destination MAC addresses. The sending workstation will receive the MAC address if the port it’s connected to, and the receive workstation will receive the different MAC address of the port it’s connected to. You can actually see this reflected in the destination of the sending workstation and the source of the receiving workstation, where the MAC addresses are exactly the same, just incremented by one. I assume this is because the switch ports are right next to each other.
 
