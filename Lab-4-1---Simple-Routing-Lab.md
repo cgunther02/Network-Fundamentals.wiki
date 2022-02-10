@@ -7,6 +7,7 @@ What is the Source and Destination MAC address on the workstation sending the pi
   - 2c:4d:54:f1:94:37
 - Destination
   - b4:fb:e4:1e:6c:96
+
 What is the Source and Destination MAC address on the workstation receiving the ping?
 - Source
   - b4:fb:e4:1e:6c:97
