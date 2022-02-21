@@ -8,4 +8,5 @@
 * [[Lab 4-1 - Simple Routing Lab]]
 * [[Lab 5-1: IP/Subnet Mask Exercises]]
 * [[Lab 5-2: Subnetting Charts]]
+* [[Lab 6-1: Simple Subnet Design]]
 * [[Lab 6-2: Subnetting in Packet Tracer]]
