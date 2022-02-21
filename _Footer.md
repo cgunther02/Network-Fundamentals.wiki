@@ -1,9 +1,11 @@
 # Colby's Net Journal
 ## Course Labs
-* [[Lab #1-1 - Network Connectivity Testing]]
-* [[Lab #2-1 - Intro to Packet Tracer and Deploying/Pinging Devices]]
-* [[Lab #2-2 - Observing LAN Activity]]
-* [[Lab #3-1 - ARP Observation]]
-* [[Lab #3-2 - Observing ARP in Packet Tracer]]
-* [[Lab 4-1 - Simple Routing Lab]]
+* [[Lab #1-1: Network Connectivity Testing]]
+* [[Lab #2-1: Intro to Packet Tracer and Deploying/Pinging Devices]]
+* [[Lab #2-2: Observing LAN Activity]]
+* [[Lab #3-1: ARP Observation]]
+* [[Lab #3-2: Observing ARP in Packet Tracer]]
+* [[Lab 4-1: Simple Routing Lab]]
 * [[Lab 5-1: IP/Subnet Mask Exercises]]
+* [[Lab 5-2: Subnetting Charts]]
+* [[Lab 6-2: Subnetting in Packet Tracer]]
