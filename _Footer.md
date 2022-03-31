@@ -10,3 +10,4 @@
 * [[Lab 5-2: Subnetting Charts]]
 * [[Lab 6-1: Simple Subnet Design]]
 * [[Lab 10-1: Packet Tracer - RIP Lab]]
+* [[Lab 10-2: Rip Routing - Packet Tracer 2]]
