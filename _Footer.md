@@ -9,3 +9,4 @@
 * [[Lab 5-1: IP/Subnet Mask Exercises]]
 * [[Lab 5-2: Subnetting Charts]]
 * [[Lab 6-1: Simple Subnet Design]]
+* [[Lab 10-1: Packet Tracer - RIP Lab]]
