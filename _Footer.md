@@ -11,3 +11,4 @@
 * [[Lab 6-1: Simple Subnet Design]]
 * [[Lab 10-1: Packet Tracer - RIP Lab]]
 * [[Lab 10-2: Rip Routing - Packet Tracer 2]]
+* [[Lab 11-1: VLANs in Packet Tracer Part 1]]
