@@ -14,3 +14,4 @@
 * [[Lab 10-2: Rip Routing - Packet Tracer 2]]
 * [[Lab 11-1: VLANs in Packet Tracer Part 1]]
 * [[Lab 11-2: VLANs in Packet Tracer Part 2]]
+* [[Lab 12-1: Wireless Channels using IWLIST]]
